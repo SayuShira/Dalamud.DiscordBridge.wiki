@@ -87,7 +87,7 @@ Immediately, you will see a list of kinds you just enabled. With ``xl!unsetchann
 <br>
 You can set up as many channels as you wish on as many servers as you wish. **Only you will be able to change these settings.**
 <br><br>
-You can find a list of available chat channels [here](https://github.com/reiichi001/Dalamud.DiscordBridge/wiki/Chat-kinds)
+You can find a list of available chat channels [here](https://github.com/SayuShira/Dalamud.DiscordBridge/wiki/Chat-kinds)
 
 ### 8. Set up Duty Finder notifications
 
