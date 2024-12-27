@@ -1,4 +1,4 @@
-Welcome to the 2022 guide for the Dalamud Discord Bridge.
+Welcome to the 2024 guide for the Dalamud Discord Bridge Reborn.
 
 Follow these simple and easy-to-understand steps to set up the bridge between Discord and Dalamud.
 
@@ -108,4 +108,4 @@ You can use this to increase the visibility of incoming messages.
 
 ### Great job!
 
-You have successfully completed our tour of the Dalamud Discord Bridge. Have fun!
+You have successfully completed our tour of the Dalamud Discord Bridge Reborn. Have fun!
