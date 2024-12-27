@@ -1,1 +1,1 @@
-Welcome to the Dalamud.DiscordBridge wiki!
+Welcome to the Dalamud.DiscordBridge Reborn wiki!
