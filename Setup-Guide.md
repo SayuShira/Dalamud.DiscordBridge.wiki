@@ -51,7 +51,7 @@ In your FFXIV game, please enter the ``/xlplugins`` command into the chat window
 <br>
 A window should appear, showing many plugins for you to choose from.
 <br>
-Please click on the "Dalamud Discord Bridge" plugin and then click "Install".
+Please click on the "Dalamud Discord Bridge Reborn" plugin and then click "Install".
 
 If you receive an error message or cannot install the plugin, please refer to our support staff in our Discord server.
 
