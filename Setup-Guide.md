@@ -104,7 +104,7 @@ For example, running the command ``xl!setprefix e 🥁`` will cause all Echo mes
 <br>
 You can use this to increase the visibility of incoming messages.
 
-### 9. Send Chat messages via Discord
+### 10. Send Chat messages via Discord
 
 To send a message via Discord, just type the Prefix, the Chat Type and your Message.
 <br>
