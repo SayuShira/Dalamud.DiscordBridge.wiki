@@ -104,7 +104,7 @@ For example, running the command ``xl!setprefix e 🥁`` will cause all Echo mes
 <br>
 You can use this to increase the visibility of incoming messages.
 
-
+### 9. Send Chat messages via Discord
 
 ### Great job!
 
