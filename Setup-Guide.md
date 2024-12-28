@@ -106,6 +106,10 @@ You can use this to increase the visibility of incoming messages.
 
 ### 9. Send Chat messages via Discord
 
+To send a message via Discord, just type the Prefix, the Chat Type and your Message.
+<br>
+For example ``xl! /say Hello``.
+
 ### Great job!
 
 You have successfully completed our tour of the Dalamud Discord Bridge Reborn. Have fun!
