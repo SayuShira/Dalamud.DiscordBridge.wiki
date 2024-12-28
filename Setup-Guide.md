@@ -108,7 +108,7 @@ You can use this to increase the visibility of incoming messages.
 
 To send a message via Discord, just type the Prefix, the Chat Type and your Message.
 <br>
-For example ``xl! /say Hello`` (Use it like the in-game chat, just with your Bot prefix in front).
+For example ``xl! /say Hello`` or ``xl!/say Hello`` (Use it like the in-game chat, just with your Bot prefix in front).
 
 ### Great job!
 
